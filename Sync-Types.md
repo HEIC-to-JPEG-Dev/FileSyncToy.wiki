@@ -11,7 +11,7 @@ New and updated files are copied left to right. Renames and deletes on the left 
 * No left folder files are deleted, or renamed. 
 * No files are copied from right to left. 
 
-**The original SyncToy only updated the right with changes made to the left. If files/folders on the right were directly modified, deleted, or added outside of SyncToy, they would be ignored and remain out of sync with the left. This was not the expected behaviour; FileSycToy checks the right side for changes and ensures that the right is a correctly replica of the left.**
+**_The original SyncToy only updated the right with changes made to the left. If files/folders on the right were directly modified, deleted, or added outside of SyncToy, they would be ignored and remain out of sync with the left. This was not the expected behaviour; FileSycToy checks the right side for changes and ensures that the right is a correctly replica of the left._**
 
 # Synchronize
 The synchronize action will make two folders mirror each other, keeping the latest changes made to the files in either folder.
