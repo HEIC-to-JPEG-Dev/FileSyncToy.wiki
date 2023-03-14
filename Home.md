@@ -4,7 +4,10 @@ Welcome to the FileSyncToy wiki!
 * [Sync Types](https://github.com/HEIC-to-JPEG-Dev/FileSyncToy/wiki/Sync-Types)
 
 # SyncToy (original)
-* [Wikipedia](https://en.wikipedia.org/wiki/SyncToy)
+The original Microsoft SyncToy was last updated on 10 Novemeber 2009 and is now
+
+* [Wikipedia: SyncToy](https://en.wikipedia.org/wiki/SyncToy)
+* [Wikipedia: Microsoft Sync Framework](https://en.wikipedia.org/wiki/Microsoft_Sync_Framework)
 * [SyncToy 2.1 64-bit Download](https://download.cnet.com/SyncToy-64-Bit/3000-2248_4-75289467.html)
 * [Microsoft Sync Framework](https://learn.microsoft.com/en-us/previous-versions/sql/synchronization/sync-framework-2.1/bb902854(v=sql.110))
 
