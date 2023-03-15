@@ -2,6 +2,7 @@ Welcome to the FileSyncToy wiki!
 
 # User Guide
 * [Sync Types](https://github.com/HEIC-to-JPEG-Dev/FileSyncToy/wiki/Sync-Types)
+* [Sync Options](https://github.com/HEIC-to-JPEG-Dev/FileSyncToy/wiki/Sync-Options)
 
 # SyncToy (original)
 The original Microsoft SyncToy was last updated on 10 Novemeber 2009 and is now
