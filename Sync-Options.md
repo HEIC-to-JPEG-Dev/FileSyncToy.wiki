@@ -9,4 +9,4 @@ It is best to be as specific as possible when designating files to include, as i
 
 If you enter text composed of three or four characters without an \*, FileSyncToy will assume you are searching for a file extension and add the wildcard (\*) and a period.
 
-If you specify an \* and additional options, for example \*; \*.bmp then the \* will be removed.
+If you specify an \* and additional options, for example \*; \*.bmp; \*.jpg then the \* will be removed, leaving \*.bmp; \*.jpg
