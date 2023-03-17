@@ -16,3 +16,4 @@ Examples:
 * \*.jpg = Only files with the 'jpg' extension, upper/lowercase is ignored
 * Jeff*.doc = All 'doc' files beginning with 'jeff'
 * \*2023\*.doc* = All files containing '2023' and file extension starting with 'doc' (for example, docx)
+* \*2023\* = All files containing '2023' regardless of file extension
