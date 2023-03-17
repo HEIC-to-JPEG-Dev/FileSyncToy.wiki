@@ -17,3 +17,7 @@ Examples:
 * Jeff*.doc = All 'doc' files beginning with 'jeff'
 * \*2023\*.doc* = All files containing '2023' and file extension starting with 'doc' (for example, docx)
 * \*2023\* = All files containing '2023' regardless of file extension
+
+# Files to exclude
+
+Exclude has priority over include. If the files to include match a file, and the exclude also matches the file; the file will be ignored.
