@@ -20,4 +20,25 @@ Examples:
 
 # Files to exclude
 
+Specify the files to exclude in the FileSyncToy run. The default is blank (no files are excluded). You cannot use \* as this would exclude all files.
+
+The customization of this option is the same as include (with the exception of the \*) for files to be excluded.
+
 Exclude has priority over include. If the files to include match a file, and the exclude also matches the file; the file will be ignored.
+
+# Exclude read-only files
+
+By selecting this option, all read-only files will be excluded during sync operations. By default, read-only files will be synced.
+
+# Exclude hidden files.
+
+By selecting this option, all hidden files will be excluded during sync operations. By default, read-only files will be synced.
+
+# Exclude system files.
+
+By selecting this option, all system files will be excluded during sync operations. By default, read-only files will be synced.
+
+
+
+
+
