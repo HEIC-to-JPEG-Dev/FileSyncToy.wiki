@@ -1,4 +1,10 @@
-Welcome to the FileSyncToy wiki!
+# FileSyncToy Overview
+FileSyncToy synchronizes, copies, and backs-up folders of files on your computer or computers.
+
+FileSyncToy helps you save time, minimize network usage, and save disk space by only copying when necessary. 
+
+FileSyncToy enables you to save how you want your folder pairs synced so you can sync again and again with a single click of a button. 
+
 
 # User Guide
 * [Sync Types](https://github.com/HEIC-to-JPEG-Dev/FileSyncToy/wiki/Sync-Types)
